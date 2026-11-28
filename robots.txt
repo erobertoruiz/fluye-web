@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://fluye.pro/sitemap.xml
